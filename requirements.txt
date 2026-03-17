@@ -1,0 +1,7 @@
+# 数据分析项目依赖包
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+scipy
